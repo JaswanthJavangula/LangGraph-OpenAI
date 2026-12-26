@@ -25,7 +25,7 @@ prompt = ChatPromptTemplate.from_messages([
 @tool('get_weather_by_city', description="Get the weather by input city name")
 def get_weather_by_city(city:str) -> str:
     try:
-        geo_response = requests.get(f'https://geocoding-api.open-meteo.com/v1/search?name={city}&count=1', timeout=10)
+        geo_response = requests.get(f'http://geocoding-api.open-meteo.com/v1/search?name={city}&count=1', timeout=10)
         geo_response.raise_for_status()
         results = geo_response.json().get("results")
         if not results:
@@ -35,7 +35,7 @@ def get_weather_by_city(city:str) -> str:
         longitude = results[0]["longitude"]
 
         weather_response = requests.get(
-            'https://api.open-meteo.com/v1/forecast',
+            'http://api.open-meteo.com/v1/forecast',
             params={"latitude": latitude, "longitude": longitude, "current_weather": True},
             timeout=10,
         )
