@@ -44,3 +44,8 @@ where = ["src"]
 [tool.uv]
 # Trust the OS certificate store (needed behind TLS-inspecting corporate proxies).
 system-certs = true
+
+[tool.uv.workspace]
+members = [
+    "src/langgraph_openai/langchain",
+]

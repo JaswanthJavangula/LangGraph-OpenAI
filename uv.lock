@@ -2,6 +2,12 @@ version = 1
 revision = 5
 requires-python = ">=3.14"
 
+[manifest]
+members = [
+    "langchain-openai-project",
+    "langgraph-openai",
+]
+
 [[package]]
 name = "aiohappyeyeballs"
 version = "2.7.1"
@@ -949,6 +955,11 @@ sdist = { url = "https://files.pythonhosted.org/packages/fa/6e/a3ff2ffaeea595326
 wheels = [
     { url = "https://files.pythonhosted.org/packages/de/cc/8bad1420ab5ad396f3c5ea7d4aabbd45b31a84aeb27bc7122756a5c55026/langchain_openai-1.8.5-py3-none-any.whl", hash = "sha256:e5bc9d1da58231496caf2e09c42c5ed21ddc8bb4e2427300c8e8a7b1a8372bf1", size = 158006, upload-time = "2026-11-19T23:16:06.374Z" },
 ]
+
+[[package]]
+name = "langchain-openai-project"
+version = "0.1.0"
+source = { editable = "src/langgraph_openai/langchain" }
 
 [[package]]
 name = "langchain-protocol"
